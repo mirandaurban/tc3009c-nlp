@@ -1,0 +1,356 @@
+{
+  "descripcion": "Consultas de evaluación de recuperación, redactadas para este proyecto. Los relevant_ids se asignaron leyendo los documentos; no se copiaron textos literales.",
+  "criterios": {
+    "respondible": "Al menos un documento cubre la consulta.",
+    "parcial": "El documento relevante cubre parte de la consulta; falta información.",
+    "ambigua": "Pueden aplicar dos documentos; ambos figuran como relevantes.",
+    "sin_evidencia": "Tema de la aplicación que la base no cubre.",
+    "fuera_de_alcance": "Tema ajeno al soporte técnico. relevant_ids vacío."
+  },
+  "consultas": [
+    {
+      "id": "V01",
+      "split": "validation",
+      "text": "¿Cómo puedo cambiar mi clave si la olvidé?",
+      "relevant_ids": [
+        "D01"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V02",
+      "split": "validation",
+      "text": "Me bloquearon la cuenta por intentar entrar muchas veces, ¿cuánto tarda en liberarse?",
+      "relevant_ids": [
+        "D02"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V03",
+      "split": "validation",
+      "text": "Ya pagué y quiero saber cuándo me llega mi comprobante fiscal.",
+      "relevant_ids": [
+        "D03"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V04",
+      "split": "validation",
+      "text": "Me cobraron dos veces la misma compra, ¿cómo me devuelven el dinero?",
+      "relevant_ids": [
+        "D04"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V05",
+      "split": "validation",
+      "text": "Mi señal de internet inalámbrica se cae constantemente en la oficina.",
+      "relevant_ids": [
+        "D05"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V06",
+      "split": "validation",
+      "text": "¿Por qué la conexión privada va lenta cuando la uso desde casa?",
+      "relevant_ids": [
+        "D06"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V07",
+      "split": "validation",
+      "text": "Quiero actualizar el programa pero no sé qué espacio necesito antes.",
+      "relevant_ids": [
+        "D07"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V08",
+      "split": "validation",
+      "text": "El programa no guarda mi documento, ¿qué puedo hacer?",
+      "relevant_ids": [
+        "D08"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V09",
+      "split": "validation",
+      "text": "¿Cuánto tiempo guardan el historial de mis solicitudes de ayuda?",
+      "relevant_ids": [
+        "D09"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V10",
+      "split": "validation",
+      "text": "¿En qué horario puedo comunicarme con el equipo de soporte?",
+      "relevant_ids": [
+        "D10"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "V11",
+      "split": "validation",
+      "text": "¿Cuál es el precio mensual del plan empresarial?",
+      "relevant_ids": [],
+      "type": "sin_evidencia"
+    },
+    {
+      "id": "V12",
+      "split": "validation",
+      "text": "¿Qué clima habrá mañana?",
+      "relevant_ids": [],
+      "type": "fuera_de_alcance"
+    },
+    {
+      "id": "V13",
+      "split": "validation",
+      "text": "¿Quién ganó el partido de anoche?",
+      "relevant_ids": [],
+      "type": "fuera_de_alcance"
+    },
+    {
+      "id": "V14",
+      "split": "validation",
+      "text": "¿Cómo cambio el color del tema de mi perfil?",
+      "relevant_ids": [],
+      "type": "sin_evidencia"
+    },
+    {
+      "id": "V15",
+      "split": "validation",
+      "text": "No puedo entrar a mi cuenta y tampoco me llega el código.",
+      "relevant_ids": [
+        "D01",
+        "D02"
+      ],
+      "type": "ambigua"
+    },
+    {
+      "id": "V16",
+      "split": "validation",
+      "text": "La conexión falla y la VPN no conecta.",
+      "relevant_ids": [
+        "D05",
+        "D06"
+      ],
+      "type": "ambigua"
+    },
+    {
+      "id": "V17",
+      "split": "validation",
+      "text": "¿Cuánto tarda en llegar el reembolso a mi tarjeta de otro país?",
+      "relevant_ids": [
+        "D04"
+      ],
+      "type": "parcial"
+    },
+    {
+      "id": "V18",
+      "split": "validation",
+      "text": "¿Puedo recuperar un archivo que borré hace dos semanas?",
+      "relevant_ids": [
+        "D08"
+      ],
+      "type": "parcial"
+    },
+    {
+      "id": "V19",
+      "split": "validation",
+      "text": "¿Hasta cuándo puedo corregir una factura emitida el mes pasado?",
+      "relevant_ids": [
+        "D03"
+      ],
+      "type": "parcial"
+    },
+    {
+      "id": "V20",
+      "split": "validation",
+      "text": "Recomiéndame una película para este fin de semana.",
+      "relevant_ids": [],
+      "type": "fuera_de_alcance"
+    },
+    {
+      "id": "T01",
+      "split": "test",
+      "text": "Se me olvidó la contraseña y no logro volver a iniciar sesión.",
+      "relevant_ids": [
+        "D01"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T02",
+      "split": "test",
+      "text": "Metí mal mi clave varias veces y ahora dice que estoy bloqueado.",
+      "relevant_ids": [
+        "D02"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T03",
+      "split": "test",
+      "text": "Necesito que me envíen la factura de un pago que acabo de hacer.",
+      "relevant_ids": [
+        "D03"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T04",
+      "split": "test",
+      "text": "El cargo de la tarjeta salió dos veces y quiero que lo revisen.",
+      "relevant_ids": [
+        "D04"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T05",
+      "split": "test",
+      "text": "El wifi del salón deja de funcionar y reinicié el equipo sin resultado.",
+      "relevant_ids": [
+        "D05"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T06",
+      "split": "test",
+      "text": "Quiero conectarme a la red privada desde mi casa, ¿qué necesito?",
+      "relevant_ids": [
+        "D06"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T07",
+      "split": "test",
+      "text": "Antes de actualizar el sistema, ¿qué debo revisar primero?",
+      "relevant_ids": [
+        "D07"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T08",
+      "split": "test",
+      "text": "Mi archivo no se guarda en la aplicación, ¿hay alguna alternativa?",
+      "relevant_ids": [
+        "D08"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T09",
+      "split": "test",
+      "text": "Si doy mis datos en una solicitud, ¿qué se borra antes de usarla para clase?",
+      "relevant_ids": [
+        "D09"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T10",
+      "split": "test",
+      "text": "¿Cuándo puedo escalar un caso y qué datos necesito enviar?",
+      "relevant_ids": [
+        "D10"
+      ],
+      "type": "respondible"
+    },
+    {
+      "id": "T11",
+      "split": "test",
+      "text": "¿Cuánto cobran por el curso de certificación?",
+      "relevant_ids": [],
+      "type": "sin_evidencia"
+    },
+    {
+      "id": "T12",
+      "split": "test",
+      "text": "¿Cuál es la capital de Australia?",
+      "relevant_ids": [],
+      "type": "fuera_de_alcance"
+    },
+    {
+      "id": "T13",
+      "split": "test",
+      "text": "¿Cómo configuro la impresora de mi oficina?",
+      "relevant_ids": [],
+      "type": "sin_evidencia"
+    },
+    {
+      "id": "T14",
+      "split": "test",
+      "text": "Escríbeme un poema sobre el otoño.",
+      "relevant_ids": [],
+      "type": "fuera_de_alcance"
+    },
+    {
+      "id": "T15",
+      "split": "test",
+      "text": "Me bloquearon la cuenta y el segundo factor no me llega.",
+      "relevant_ids": [
+        "D01",
+        "D02"
+      ],
+      "type": "ambigua"
+    },
+    {
+      "id": "T16",
+      "split": "test",
+      "text": "No funciona la red y no alcanzo recursos internos desde la VPN.",
+      "relevant_ids": [
+        "D05",
+        "D06"
+      ],
+      "type": "ambigua"
+    },
+    {
+      "id": "T17",
+      "split": "test",
+      "text": "¿Cuánto tardan en llegar 300 pesos de devolución a mi cuenta?",
+      "relevant_ids": [
+        "D04"
+      ],
+      "type": "parcial"
+    },
+    {
+      "id": "T18",
+      "split": "test",
+      "text": "¿Puedo recuperar un documento borrado después de un mes?",
+      "relevant_ids": [
+        "D08"
+      ],
+      "type": "parcial"
+    },
+    {
+      "id": "T19",
+      "split": "test",
+      "text": "¿Puedo emitir la factura con un RFC distinto del que tengo registrado?",
+      "relevant_ids": [
+        "D03"
+      ],
+      "type": "parcial"
+    },
+    {
+      "id": "T20",
+      "split": "test",
+      "text": "Recomiéndame un libro de ciencia ficción.",
+      "relevant_ids": [],
+      "type": "fuera_de_alcance"
+    }
+  ]
+}

@@ -1,0 +1,1171 @@
+{
+  "estrategia_elegida": "condicionada",
+  "criterio_seleccion": "Recall@3 en validación",
+  "clasificador": "models/clasico.joblib (entrenado con train)",
+  "resumen": [
+    {
+      "partición": "validation",
+      "estrategia": "global",
+      "recall@1": 0.4,
+      "recall@3": 0.6667,
+      "recall@5": 1.0,
+      "MRR": 0.6289,
+      "consultas": 15
+    },
+    {
+      "partición": "validation",
+      "estrategia": "condicionada",
+      "recall@1": 0.4,
+      "recall@3": 0.8,
+      "recall@5": 0.8667,
+      "MRR": 0.65,
+      "consultas": 15
+    },
+    {
+      "partición": "test",
+      "estrategia": "global",
+      "recall@1": 0.4333,
+      "recall@3": 0.9,
+      "recall@5": 0.9333,
+      "MRR": 0.6778,
+      "consultas": 15
+    },
+    {
+      "partición": "test",
+      "estrategia": "condicionada",
+      "recall@1": 0.4,
+      "recall@3": 0.7333,
+      "recall@5": 0.7333,
+      "MRR": 0.5889,
+      "consultas": 15
+    }
+  ],
+  "por_consulta": {
+    "validation|global": [
+      {
+        "id": "V01",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "rr": 0.2,
+        "relevant": [
+          "D01"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D02",
+          "D08",
+          "D01"
+        ]
+      },
+      {
+        "id": "V02",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "relevant": [
+          "D02"
+        ],
+        "ranked_top5": [
+          "D04",
+          "D06",
+          "D05",
+          "D02",
+          "D01"
+        ]
+      },
+      {
+        "id": "V03",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D01",
+          "D02",
+          "D03",
+          "D04"
+        ]
+      },
+      {
+        "id": "V04",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "rr": 0.2,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D01",
+          "D10",
+          "D04"
+        ]
+      },
+      {
+        "id": "V05",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D05"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D04",
+          "D06",
+          "D03",
+          "D09"
+        ]
+      },
+      {
+        "id": "V06",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D06"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D07",
+          "D01",
+          "D04"
+        ]
+      },
+      {
+        "id": "V07",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D07"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D03",
+          "D04",
+          "D09",
+          "D06"
+        ]
+      },
+      {
+        "id": "V08",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D08",
+          "D10",
+          "D03",
+          "D05"
+        ]
+      },
+      {
+        "id": "V09",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "rr": 0.2,
+        "relevant": [
+          "D09"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D03",
+          "D02",
+          "D01",
+          "D09"
+        ]
+      },
+      {
+        "id": "V10",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D10"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D04",
+          "D07",
+          "D09",
+          "D06"
+        ]
+      },
+      {
+        "id": "V15",
+        "type": "ambigua",
+        "predicted_label": "acceso",
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D01",
+          "D02"
+        ],
+        "ranked_top5": [
+          "D01",
+          "D02",
+          "D06",
+          "D10",
+          "D03"
+        ]
+      },
+      {
+        "id": "V16",
+        "type": "ambigua",
+        "predicted_label": "conectividad",
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D05",
+          "D06"
+        ],
+        "ranked_top5": [
+          "D06",
+          "D05",
+          "D01",
+          "D03",
+          "D08"
+        ]
+      },
+      {
+        "id": "V17",
+        "type": "parcial",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D04",
+          "D03",
+          "D10",
+          "D01",
+          "D02"
+        ]
+      },
+      {
+        "id": "V18",
+        "type": "parcial",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D01",
+          "D08",
+          "D04",
+          "D03"
+        ]
+      },
+      {
+        "id": "V19",
+        "type": "parcial",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D10",
+          "D08",
+          "D07",
+          "D04"
+        ]
+      }
+    ],
+    "validation|condicionada": [
+      {
+        "id": "V01",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D01"
+        ],
+        "ranked_top5": [
+          "D02",
+          "D01",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "V02",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "rr": 0.0,
+        "relevant": [
+          "D02"
+        ],
+        "ranked_top5": [
+          "D04",
+          "D09",
+          "D03",
+          "D10"
+        ]
+      },
+      {
+        "id": "V03",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "rr": 0.0,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D01",
+          "D02",
+          "D09"
+        ]
+      },
+      {
+        "id": "V04",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D04",
+          "D03",
+          "D09"
+        ]
+      },
+      {
+        "id": "V05",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D05"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "V06",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D06"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "V07",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D07"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D09",
+          "D10",
+          "D08"
+        ]
+      },
+      {
+        "id": "V08",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D08",
+          "D10",
+          "D09"
+        ]
+      },
+      {
+        "id": "V09",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "relevant": [
+          "D09"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D02",
+          "D01",
+          "D09"
+        ]
+      },
+      {
+        "id": "V10",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D10"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D09",
+          "D06",
+          "D05"
+        ]
+      },
+      {
+        "id": "V15",
+        "type": "ambigua",
+        "predicted_label": "acceso",
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D01",
+          "D02"
+        ],
+        "ranked_top5": [
+          "D01",
+          "D02",
+          "D10",
+          "D09"
+        ]
+      },
+      {
+        "id": "V16",
+        "type": "ambigua",
+        "predicted_label": "conectividad",
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D05",
+          "D06"
+        ],
+        "ranked_top5": [
+          "D06",
+          "D05",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "V17",
+        "type": "parcial",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D04",
+          "D03",
+          "D10",
+          "D09"
+        ]
+      },
+      {
+        "id": "V18",
+        "type": "parcial",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D08",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "V19",
+        "type": "parcial",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D10",
+          "D04",
+          "D09"
+        ]
+      }
+    ],
+    "test|global": [
+      {
+        "id": "T01",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D01"
+        ],
+        "ranked_top5": [
+          "D01",
+          "D05",
+          "D06",
+          "D03",
+          "D08"
+        ]
+      },
+      {
+        "id": "T02",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333,
+        "relevant": [
+          "D02"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D01",
+          "D02",
+          "D03",
+          "D04"
+        ]
+      },
+      {
+        "id": "T03",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D07",
+          "D05",
+          "D06",
+          "D02"
+        ]
+      },
+      {
+        "id": "T04",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D04",
+          "D07",
+          "D06",
+          "D10"
+        ]
+      },
+      {
+        "id": "T05",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "rr": 0.0,
+        "relevant": [
+          "D05"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D10",
+          "D04",
+          "D06",
+          "D01"
+        ]
+      },
+      {
+        "id": "T06",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D06"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D07",
+          "D01",
+          "D04"
+        ]
+      },
+      {
+        "id": "T07",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D07"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D03",
+          "D10",
+          "D09",
+          "D06"
+        ]
+      },
+      {
+        "id": "T08",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D08",
+          "D04",
+          "D05",
+          "D06",
+          "D07"
+        ]
+      },
+      {
+        "id": "T09",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D09"
+        ],
+        "ranked_top5": [
+          "D09",
+          "D07",
+          "D10",
+          "D03",
+          "D08"
+        ]
+      },
+      {
+        "id": "T10",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D10"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D10",
+          "D08",
+          "D04",
+          "D03"
+        ]
+      },
+      {
+        "id": "T15",
+        "type": "ambigua",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.5,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D01",
+          "D02"
+        ],
+        "ranked_top5": [
+          "D06",
+          "D02",
+          "D05",
+          "D03",
+          "D01"
+        ]
+      },
+      {
+        "id": "T16",
+        "type": "ambigua",
+        "predicted_label": "conectividad",
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D05",
+          "D06"
+        ],
+        "ranked_top5": [
+          "D06",
+          "D05",
+          "D03",
+          "D08",
+          "D01"
+        ]
+      },
+      {
+        "id": "T17",
+        "type": "parcial",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D06",
+          "D02",
+          "D04",
+          "D09",
+          "D01"
+        ]
+      },
+      {
+        "id": "T18",
+        "type": "parcial",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D08",
+          "D02",
+          "D01",
+          "D04"
+        ]
+      },
+      {
+        "id": "T19",
+        "type": "parcial",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D08",
+          "D04",
+          "D07",
+          "D06"
+        ]
+      }
+    ],
+    "test|condicionada": [
+      {
+        "id": "T01",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "rr": 0.0,
+        "relevant": [
+          "D01"
+        ],
+        "ranked_top5": [
+          "D08",
+          "D07",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "T02",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "rr": 0.0,
+        "relevant": [
+          "D02"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "T03",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D04",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "T04",
+        "type": "respondible",
+        "predicted_label": "pagos",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D04",
+          "D10",
+          "D09"
+        ]
+      },
+      {
+        "id": "T05",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.3333333333333333,
+        "relevant": [
+          "D05"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D06",
+          "D05",
+          "D09"
+        ]
+      },
+      {
+        "id": "T06",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D06"
+        ],
+        "ranked_top5": [
+          "D05",
+          "D06",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "T07",
+        "type": "respondible",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "rr": 0.0,
+        "relevant": [
+          "D07"
+        ],
+        "ranked_top5": [
+          "D10",
+          "D09",
+          "D02",
+          "D01"
+        ]
+      },
+      {
+        "id": "T08",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D08",
+          "D07",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "T09",
+        "type": "respondible",
+        "predicted_label": "conectividad",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D09"
+        ],
+        "ranked_top5": [
+          "D09",
+          "D10",
+          "D05",
+          "D06"
+        ]
+      },
+      {
+        "id": "T10",
+        "type": "respondible",
+        "predicted_label": "software",
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "relevant": [
+          "D10"
+        ],
+        "ranked_top5": [
+          "D07",
+          "D10",
+          "D08",
+          "D09"
+        ]
+      },
+      {
+        "id": "T15",
+        "type": "ambigua",
+        "predicted_label": "acceso",
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D01",
+          "D02"
+        ],
+        "ranked_top5": [
+          "D02",
+          "D01",
+          "D10",
+          "D09"
+        ]
+      },
+      {
+        "id": "T16",
+        "type": "ambigua",
+        "predicted_label": "conectividad",
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D05",
+          "D06"
+        ],
+        "ranked_top5": [
+          "D06",
+          "D05",
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "T17",
+        "type": "parcial",
+        "predicted_label": "acceso",
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "rr": 0.0,
+        "relevant": [
+          "D04"
+        ],
+        "ranked_top5": [
+          "D02",
+          "D09",
+          "D01",
+          "D10"
+        ]
+      },
+      {
+        "id": "T18",
+        "type": "parcial",
+        "predicted_label": "software",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D08"
+        ],
+        "ranked_top5": [
+          "D08",
+          "D09",
+          "D10",
+          "D07"
+        ]
+      },
+      {
+        "id": "T19",
+        "type": "parcial",
+        "predicted_label": "pagos",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "relevant": [
+          "D03"
+        ],
+        "ranked_top5": [
+          "D03",
+          "D04",
+          "D09",
+          "D10"
+        ]
+      }
+    ]
+  }
+}

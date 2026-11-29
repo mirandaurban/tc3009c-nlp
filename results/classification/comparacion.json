@@ -1,0 +1,29 @@
+{
+  "ganador": "contextual",
+  "f1_macro_validacion": {
+    "clasico": 0.475,
+    "contextual": 1.0
+  },
+  "f1_macro_prueba": {
+    "clasico": 0.575,
+    "contextual": 0.8666666666666666
+  },
+  "etiquetas": [
+    "acceso",
+    "conectividad",
+    "pagos",
+    "software"
+  ],
+  "seleccion_clasico": [
+    {
+      "modelo": "multinomial_nb",
+      "f1_macro_validacion": 0.475,
+      "accuracy_validacion": 0.5
+    },
+    {
+      "modelo": "logistic_regression",
+      "f1_macro_validacion": 0.45833333333333326,
+      "accuracy_validacion": 0.5
+    }
+  ]
+}
