@@ -1,0 +1,12 @@
+{
+  "D01": {"category": "acceso", "transversal": false},
+  "D02": {"category": "acceso", "transversal": false},
+  "D03": {"category": "pagos", "transversal": false},
+  "D04": {"category": "pagos", "transversal": false},
+  "D05": {"category": "conectividad", "transversal": false},
+  "D06": {"category": "conectividad", "transversal": false},
+  "D07": {"category": "software", "transversal": false},
+  "D08": {"category": "software", "transversal": false},
+  "D09": {"category": null, "transversal": true},
+  "D10": {"category": null, "transversal": true}
+}
