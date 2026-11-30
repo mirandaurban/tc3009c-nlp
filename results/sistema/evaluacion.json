@@ -1,0 +1,68 @@
+{
+  "configuracion": {
+    "estrategia": "condicionada",
+    "beta": 0.0,
+    "umbrales": {
+      "min_score": 0.15,
+      "min_overlap": 0.1
+    },
+    "seleccion": "solo validación (Recall@3 para estrategia; exactitud balanceada para umbrales)",
+    "exactitud_balanceada_validacion": 0.7083
+  },
+  "validacion": {
+    "exactitud_balanceada_abstencion": 0.708,
+    "tasa_respuesta": 0.5,
+    "respuestas_con_doc_correcto": 0.7,
+    "respuestas_incorrectas_en_no_respondibles": 2
+  },
+  "prueba": {
+    "exactitud_balanceada_abstencion": 0.542,
+    "tasa_respuesta": 0.55,
+    "respuestas_con_doc_correcto": 0.7,
+    "respuestas_incorrectas_en_no_respondibles": 4
+  },
+  "recuperacion_validacion": [
+    {
+      "estrategia": "global",
+      "Recall@1": 0.4,
+      "Recall@3": 0.667,
+      "MRR": 0.629
+    },
+    {
+      "estrategia": "condicionada",
+      "Recall@1": 0.4,
+      "Recall@3": 0.8,
+      "MRR": 0.65
+    },
+    {
+      "estrategia": "blanda β=0.05",
+      "Recall@1": 0.4,
+      "Recall@3": 0.733,
+      "MRR": 0.624
+    },
+    {
+      "estrategia": "blanda β=0.1",
+      "Recall@1": 0.333,
+      "Recall@3": 0.733,
+      "MRR": 0.591
+    },
+    {
+      "estrategia": "blanda β=0.2",
+      "Recall@1": 0.4,
+      "Recall@3": 0.733,
+      "MRR": 0.639
+    },
+    {
+      "estrategia": "blanda β=0.3",
+      "Recall@1": 0.4,
+      "Recall@3": 0.8,
+      "MRR": 0.656
+    },
+    {
+      "estrategia": "blanda β=0.5",
+      "Recall@1": 0.4,
+      "Recall@3": 0.8,
+      "MRR": 0.644
+    }
+  ]
+}

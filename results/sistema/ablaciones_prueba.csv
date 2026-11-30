@@ -1,0 +1,5 @@
+variante,Recall@3 (prueba),exactitud_balanceada_abstencion,respuestas_incorrectas_en_no_respondibles
+sin clasificación (global),0.9,0.625,4
+clasificación dura (condicionada),0.733,0.542,4
+clasificación blanda (configuración final),0.733,0.542,4
+sin abstención (siempre responde),0.733,0.5,8

@@ -1,8 +1,13 @@
 """Recuperación interpretable: TF-IDF con similitud coseno.
 
-Por defecto la búsqueda es GLOBAL: la consulta se compara contra todos los
-documentos. Con `candidate_ids` se restringe a un subconjunto; el vectorizador
-sigue ajustado con todo el corpus, así que las dos búsquedas son comparables.
+Modos de búsqueda:
+- Global: la consulta se compara contra todos los documentos.
+- Condicionada (`candidate_ids`): solo se buscan los candidatos indicados. Un error
+  de clasificación puede excluir el documento correcto.
+- Con bono (`bonus`): el puntaje de similitud se suma a un bono por documento para
+  ordenar, pero ningún documento queda excluido. El score devuelto es el coseno puro.
+
+El vectorizador siempre está ajustado con todo el corpus, así que los modos son comparables.
 """
 from __future__ import annotations
 
@@ -37,10 +42,11 @@ class TfidfRetriever:
     def ids(self) -> list[str]:
         return list(self._ids)
 
-    def search(self, query: str, top_k: int = 3, candidate_ids=None) -> list[dict]:
-        """Devuelve los `top_k` documentos más similares, de mayor a menor score.
+    def search(self, query: str, top_k: int = 3, candidate_ids=None, bonus=None) -> list[dict]:
+        """Devuelve los `top_k` documentos más similares, de mayor a menor.
 
-        `candidate_ids`: si se indica, solo se buscan entre esos documentos.
+        candidate_ids: si se indica, solo se buscan entre esos documentos.
+        bonus: diccionario id -> bono que se suma al coseno solo para ordenar.
         Un score de 0.0 indica que la consulta no comparte vocabulario con el documento.
         """
         if not isinstance(top_k, int) or isinstance(top_k, bool) or top_k < 1:
@@ -61,8 +67,12 @@ class TfidfRetriever:
 
         q = self._vectorizer.transform([cleaned])
         scores = cosine_similarity(q, self._matrix).ravel()
+        ranking_scores = scores.copy()
+        if bonus:
+            for i, doc_id in enumerate(self._ids):
+                ranking_scores[i] += float(bonus.get(doc_id, 0.0))
         results = []
-        for i in rank_indices(scores, self._ids, top_k, candidates):
+        for i in rank_indices(ranking_scores, self._ids, top_k, candidates):
             doc = self._docs[i]
             results.append(
                 {"id": doc["id"], "title": doc["title"], "text": doc["text"], "score": float(scores[i])}
