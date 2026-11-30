@@ -1,20 +1,19 @@
 {
   "validacion": {
-    "correcto": 11,
+    "correcto": 12,
     "abstención incorrecta": 4,
-    "documento incorrecto": 3,
+    "documento incorrecto": 2,
     "respuesta indebida": 2
   },
   "prueba": {
-    "correcto": 9,
-    "abstención incorrecta": 5,
-    "respuesta indebida": 4,
+    "correcto": 13,
+    "respuesta indebida": 3,
+    "abstención incorrecta": 2,
     "documento incorrecto": 2
   },
   "causas_prueba": {
-    "-": 9,
-    "abstención": 6,
-    "clasificación + abstención": 3,
+    "-": 13,
+    "abstención": 5,
     "ranking": 2
   }
 }

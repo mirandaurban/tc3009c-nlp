@@ -1,8 +1,9 @@
 {
   "estrategia": "condicionada",
   "beta": 0.0,
+  "clasificador": "contextual",
   "umbrales": {
-    "min_score": 0.15,
+    "min_score": 0.1,
     "min_overlap": 0.1
   },
   "seleccion": "solo validación (Recall@3 para estrategia; exactitud balanceada para umbrales)",

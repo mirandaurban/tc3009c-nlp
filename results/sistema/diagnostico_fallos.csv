@@ -1,41 +1,41 @@
 id,split,type,texto,categoria_predicha,categoria_esperada,resultado,causa,estado
 V01,validation,respondible,¿Cómo puedo cambiar mi clave si la olvidé?,acceso,acceso,abstención incorrecta,abstención,abstained
-V02,validation,respondible,"Me bloquearon la cuenta por intentar entrar muchas veces, ¿cuánto tarda en liberarse?",pagos,acceso,documento incorrecto,clasificación + recuperación,answered
-V03,validation,respondible,Ya pagué y quiero saber cuándo me llega mi comprobante fiscal.,acceso,pagos,abstención incorrecta,clasificación + abstención,abstained
+V02,validation,respondible,"Me bloquearon la cuenta por intentar entrar muchas veces, ¿cuánto tarda en liberarse?",acceso,acceso,correcto,-,answered
+V03,validation,respondible,Ya pagué y quiero saber cuándo me llega mi comprobante fiscal.,pagos,pagos,abstención incorrecta,abstención,abstained
 V04,validation,respondible,"Me cobraron dos veces la misma compra, ¿cómo me devuelven el dinero?",pagos,pagos,abstención incorrecta,abstención,abstained
 V05,validation,respondible,Mi señal de internet inalámbrica se cae constantemente en la oficina.,conectividad,conectividad,correcto,-,answered
 V06,validation,respondible,¿Por qué la conexión privada va lenta cuando la uso desde casa?,conectividad,conectividad,documento incorrecto,ranking,answered
 V07,validation,respondible,Quiero actualizar el programa pero no sé qué espacio necesito antes.,software,software,correcto,-,answered
 V08,validation,respondible,"El programa no guarda mi documento, ¿qué puedo hacer?",software,software,documento incorrecto,ranking,answered
 V09,validation,respondible,¿Cuánto tiempo guardan el historial de mis solicitudes de ayuda?,acceso,,abstención incorrecta,abstención,abstained
-V10,validation,respondible,¿En qué horario puedo comunicarme con el equipo de soporte?,conectividad,,correcto,-,answered
-V11,validation,sin_evidencia,¿Cuál es el precio mensual del plan empresarial?,software,,correcto,-,abstained
-V12,validation,fuera_de_alcance,¿Qué clima habrá mañana?,acceso,,correcto,-,abstained
-V13,validation,fuera_de_alcance,¿Quién ganó el partido de anoche?,acceso,,correcto,-,abstained
-V14,validation,sin_evidencia,¿Cómo cambio el color del tema de mi perfil?,pagos,,correcto,-,abstained
+V10,validation,respondible,¿En qué horario puedo comunicarme con el equipo de soporte?,acceso,,correcto,-,answered
+V11,validation,sin_evidencia,¿Cuál es el precio mensual del plan empresarial?,pagos,,correcto,-,abstained
+V12,validation,fuera_de_alcance,¿Qué clima habrá mañana?,conectividad,,correcto,-,abstained
+V13,validation,fuera_de_alcance,¿Quién ganó el partido de anoche?,conectividad,,correcto,-,abstained
+V14,validation,sin_evidencia,¿Cómo cambio el color del tema de mi perfil?,acceso,,correcto,-,abstained
 V15,validation,ambigua,No puedo entrar a mi cuenta y tampoco me llega el código.,acceso,acceso,correcto,-,answered
 V16,validation,ambigua,La conexión falla y la VPN no conecta.,conectividad,conectividad,correcto,-,answered
 V17,validation,parcial,¿Cuánto tarda en llegar el reembolso a mi tarjeta de otro país?,pagos,pagos,respuesta indebida,abstención,answered
-V18,validation,parcial,¿Puedo recuperar un archivo que borré hace dos semanas?,software,software,correcto,-,abstained
+V18,validation,parcial,¿Puedo recuperar un archivo que borré hace dos semanas?,pagos,software,correcto,-,abstained
 V19,validation,parcial,¿Hasta cuándo puedo corregir una factura emitida el mes pasado?,pagos,pagos,respuesta indebida,abstención,answered
-V20,validation,fuera_de_alcance,Recomiéndame una película para este fin de semana.,acceso,,correcto,-,abstained
-T01,test,respondible,Se me olvidó la contraseña y no logro volver a iniciar sesión.,software,acceso,abstención incorrecta,clasificación + abstención,abstained
-T02,test,respondible,Metí mal mi clave varias veces y ahora dice que estoy bloqueado.,conectividad,acceso,abstención incorrecta,clasificación + abstención,abstained
+V20,validation,fuera_de_alcance,Recomiéndame una película para este fin de semana.,software,,correcto,-,abstained
+T01,test,respondible,Se me olvidó la contraseña y no logro volver a iniciar sesión.,acceso,acceso,correcto,-,answered
+T02,test,respondible,Metí mal mi clave varias veces y ahora dice que estoy bloqueado.,acceso,acceso,abstención incorrecta,abstención,abstained
 T03,test,respondible,Necesito que me envíen la factura de un pago que acabo de hacer.,pagos,pagos,correcto,-,answered
 T04,test,respondible,El cargo de la tarjeta salió dos veces y quiero que lo revisen.,pagos,pagos,documento incorrecto,ranking,answered
 T05,test,respondible,El wifi del salón deja de funcionar y reinicié el equipo sin resultado.,conectividad,conectividad,abstención incorrecta,abstención,abstained
 T06,test,respondible,"Quiero conectarme a la red privada desde mi casa, ¿qué necesito?",conectividad,conectividad,documento incorrecto,ranking,answered
-T07,test,respondible,"Antes de actualizar el sistema, ¿qué debo revisar primero?",acceso,software,abstención incorrecta,clasificación + abstención,abstained
+T07,test,respondible,"Antes de actualizar el sistema, ¿qué debo revisar primero?",software,software,correcto,-,answered
 T08,test,respondible,"Mi archivo no se guarda en la aplicación, ¿hay alguna alternativa?",software,software,correcto,-,answered
-T09,test,respondible,"Si doy mis datos en una solicitud, ¿qué se borra antes de usarla para clase?",conectividad,,correcto,-,answered
-T10,test,respondible,¿Cuándo puedo escalar un caso y qué datos necesito enviar?,software,,abstención incorrecta,abstención,abstained
-T11,test,sin_evidencia,¿Cuánto cobran por el curso de certificación?,conectividad,,respuesta indebida,abstención,answered
-T12,test,fuera_de_alcance,¿Cuál es la capital de Australia?,conectividad,,correcto,-,abstained
-T13,test,sin_evidencia,¿Cómo configuro la impresora de mi oficina?,acceso,,correcto,-,abstained
+T09,test,respondible,"Si doy mis datos en una solicitud, ¿qué se borra antes de usarla para clase?",acceso,,correcto,-,answered
+T10,test,respondible,¿Cuándo puedo escalar un caso y qué datos necesito enviar?,pagos,,correcto,-,answered
+T11,test,sin_evidencia,¿Cuánto cobran por el curso de certificación?,pagos,,respuesta indebida,abstención,answered
+T12,test,fuera_de_alcance,¿Cuál es la capital de Australia?,pagos,,correcto,-,abstained
+T13,test,sin_evidencia,¿Cómo configuro la impresora de mi oficina?,software,,correcto,-,abstained
 T14,test,fuera_de_alcance,Escríbeme un poema sobre el otoño.,pagos,,correcto,-,abstained
 T15,test,ambigua,Me bloquearon la cuenta y el segundo factor no me llega.,acceso,acceso,correcto,-,answered
 T16,test,ambigua,No funciona la red y no alcanzo recursos internos desde la VPN.,conectividad,conectividad,correcto,-,answered
-T17,test,parcial,¿Cuánto tardan en llegar 300 pesos de devolución a mi cuenta?,acceso,pagos,respuesta indebida,abstención,answered
-T18,test,parcial,¿Puedo recuperar un documento borrado después de un mes?,software,software,respuesta indebida,abstención,answered
+T17,test,parcial,¿Cuánto tardan en llegar 300 pesos de devolución a mi cuenta?,pagos,pagos,correcto,-,abstained
+T18,test,parcial,¿Puedo recuperar un documento borrado después de un mes?,pagos,software,respuesta indebida,abstención,answered
 T19,test,parcial,¿Puedo emitir la factura con un RFC distinto del que tengo registrado?,pagos,pagos,respuesta indebida,abstención,answered
-T20,test,fuera_de_alcance,Recomiéndame un libro de ciencia ficción.,pagos,,correcto,-,abstained
+T20,test,fuera_de_alcance,Recomiéndame un libro de ciencia ficción.,software,,correcto,-,abstained

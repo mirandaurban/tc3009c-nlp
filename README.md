@@ -10,12 +10,6 @@ pip install -r requirements.txt
 pytest                      # 54 pruebas
 ```
 
-Opcional, solo para el clasificador contextual:
-
-```bash
-pip install -r requirements-contextual.txt
-```
-
 ## Orden de ejecución
 
 | Paso | Archivo | Qué produce |

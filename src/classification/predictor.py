@@ -30,3 +30,19 @@ def category_probabilities(model, text: str) -> dict[str, float]:
 def predict_label(probabilities: dict[str, float]) -> str:
     """Categoría con mayor puntuación. En empate gana la primera en orden alfabético."""
     return max(sorted(probabilities), key=lambda label: probabilities[label])
+
+
+def load_contextual():
+    """Clasificador contextual (requiere caché del encoder y el checkpoint)."""
+    from src.classification.contextual_classifier import load_contextual_classifier
+
+    return load_contextual_classifier()
+
+
+def load_by_kind(kind: str):
+    """Carga el clasificador indicado en la configuración: 'clasico' o 'contextual'."""
+    if kind == "clasico":
+        return load_classifier()
+    if kind == "contextual":
+        return load_contextual()
+    raise ValueError(f"Clasificador desconocido: {kind!r}")

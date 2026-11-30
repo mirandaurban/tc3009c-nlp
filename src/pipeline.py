@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 import re
 
-from src.classification.predictor import category_probabilities, load_classifier, predict_label
+from src.classification.predictor import category_probabilities, load_by_kind, predict_label
 from src.data.loader import ROOT, load_knowledge_base
 from src.generation.abstention import Thresholds, decide
 from src.generation.answer_builder import extract_answer
@@ -106,7 +106,7 @@ def build_default_system() -> SupportSystem:
         )
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     thresholds = Thresholds(config["umbrales"]["min_score"], config["umbrales"]["min_overlap"])
-    return SupportSystem(load_knowledge_base(), load_classifier(), thresholds,
+    return SupportSystem(load_knowledge_base(), load_by_kind(config.get("clasificador", "clasico")), thresholds,
                          strategy=config["estrategia"], beta=config["beta"])
 
 
