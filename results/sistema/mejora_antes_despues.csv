@@ -1,0 +1,5 @@
+partición,versión,Recall@3,MRR
+validation,antes (clásico),0.8,0.65
+validation,después (contextual),0.867,0.717
+test,antes (clásico),0.733,0.589
+test,después (contextual),0.933,0.789
